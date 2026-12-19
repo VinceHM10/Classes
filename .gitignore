@@ -1,0 +1,24 @@
+# System Files
+# ==========================================
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Node.js
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+
+# Local environment files
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# IDEs and Text Editors
+# ==========================================
+.vscode/
+.idea/
